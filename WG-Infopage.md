@@ -8,5 +8,8 @@ Content
    * User since
    * Current Points
    * Admin or standard
+* Link to activities
 
 Admin can change if other user is admin or not.
+
+If new WG everything is empty and can be edited

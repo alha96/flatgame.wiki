@@ -4,7 +4,7 @@
 * Invite new members (admin only)
 * (Statistics)
 * Members
-** Profile Pic
+.* Profile Pic
 ** Name
 ** User since
 ** Current Points

@@ -1,4 +1,4 @@
-#Infopage about WG
+# Infopage about WG
 
 * Name (Admin can change)
 * Invite new members (admin only)

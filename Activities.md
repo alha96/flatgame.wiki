@@ -7,7 +7,9 @@ Admin can change all settings, other only read
 * description
 * points
 * interval/regularity (dynamic)
-** n days
-** n weeks 
-** n months
+   * n days
+   * n weeks 
+   * n months
 * max overdue days (optional --> no warning of overdue)
+
+Admin can add new activity
